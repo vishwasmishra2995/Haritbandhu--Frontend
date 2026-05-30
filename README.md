@@ -19,16 +19,6 @@
 
 ---
 
-**B.Tech Final Year Capstone Project**  
-Axis Institute of Technology & Management  
-Academic Year 2025–26
-
-**Team Members:**
-| Name | Role |
-|---|---|
-| Sneha Gupta |  Team Lead & Backend Developer( Backend +System +APIs ) |
-| Simran Savita | Frontend Developer & QA |
-| Jatin Yadav | Backend Developer (Database + Security )|
 
 </div>
 
